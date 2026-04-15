@@ -1,0 +1,65 @@
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding:3px 29px; */
+    margin-bottom: 50px;
+}
+.container ul{
+    display: flex;
+    list-style: none; 
+}
+
+.company-nav-logo{
+    display: flex;
+    justify-content: space-between;
+    width: 150px;
+    height: 36px;
+    align-items: center;
+}
+.middle-nav{
+    display: flex;
+    justify-content: space-evenly;
+    width: 408px;
+    height: 22px;
+}
+
+.last-nav{
+    display: flex;
+    width: 143px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container a{
+     font-family: 'Poppins';
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    text-decoration: none;
+    line-height: 140%;
+    letter-spacing: 0px;
+    color: rgba(158, 163, 174, 1);
+}
+
+.signup{
+    background-color: rgba(35, 116, 238, 1);
+    padding: 10px 20px;
+    border-radius: 24px;
+}
+.signup a{
+    color: #F8F8FA;
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    
+
+}
+
+.middle-nav li:first-child a {
+    color: rgba(6, 56, 82, 1);
+}

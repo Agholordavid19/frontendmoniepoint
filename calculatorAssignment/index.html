@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <input id="calc-input" type="text" aria-hidden="true" />
+    <div class="calculator-card">
+        <p class="calc-label">David Calculator App</p>
+        <div class="display-wrapper">
+            <div id="expression-display">&#8203;</div>
+            <div id="result-display">0</div>
+        </div>
+        <div class="btn-grid">
+            <button class="action">AC</button>
+            <button class="action">clear</button>
+            <button class="operator" data-op="%">%</button>
+            <button class="operator" data-op="/">÷</button>
+
+            <button class="digit" >7</button>
+            <button class="digit" >8</button>
+            <button class="digit">9</button>
+            <button class="operator" data-op="*">×</button>
+
+            <button class="digit">4</button>
+            <button class="digit">5</button>
+            <button class="digit">6</button>
+            <button class="operator" data-op="-">−</button>
+
+            <button class="digit">1</button>
+            <button class="digit">2</button>
+            <button class="digit">3</button>
+            <button class="operator" data-op="+">+</button>
+
+            <button class="digit" >0</button>
+            <button class="digit">.</button>
+            <button class="equals">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

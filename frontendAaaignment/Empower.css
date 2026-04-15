@@ -1,0 +1,89 @@
+.empower{
+    display: flex;
+    justify-content: center;
+    width: 1180px;
+    height: 413px;
+    padding: 40px;
+    margin-bottom: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.empower-text>div{
+    width: 485px;
+    height: 112px;
+}
+.empower-text>div>p{
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 145%;
+    letter-spacing: -0.5%;
+     color: rgba(158, 163, 174, 1);
+}
+.empower-text>div>h2{
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: -1%;
+    color: rgba(6, 56, 82, 1);
+}
+.empower-images-container{
+    display: flex;
+    justify-content: space-between;
+    width: 529px;
+    height: 28px;
+}
+
+.empower-text a{
+    text-decoration: none;
+    padding: 20px;
+    background-color: rgba(35, 116, 238, 1);
+    border-radius: 36px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(116, 107, 197, 0.8);
+}
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 156px;
+    height: 68px; 
+}
+.logo-container>img{
+    width: 48px;
+    height: 48.01px;
+}
+
+.logo-container>div>h5{
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 125%;
+    letter-spacing: -1%;
+    color: rgba(35, 116, 238, 1);
+    margin: 0%;
+    padding: 0;
+}
+.logo-container>div>p{
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 160%;
+    letter-spacing: -0.5%;
+    margin: 0%;
+    padding: 0;
+    color: rgba(6, 56, 82, 1);
+}
+
+
+.empower-image{
+    background-color: rgba(40, 44, 66, 0.08);
+    width: 570px;
+    height: 413px;
+}

@@ -1,0 +1,15 @@
+.school-woods-text{
+    width: 656px;
+    height: 124px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.school-woods-text>h1{
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: -1%;
+}

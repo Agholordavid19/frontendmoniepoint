@@ -1,0 +1,114 @@
+footer{
+    background-color: #063852;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 80px;
+}
+footer a{
+     text-decoration: none;
+}
+.edu-class{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.edu-text{
+    width: 476px;
+    height: 344px;
+}
+.edu-text h1{
+    font-family: "poppins";
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 140%;
+    color: #fff;
+}
+.edu-text p{
+    font-family: "poppins";
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 145%;
+    color: #9EA3AE;
+    letter-spacing: -0.5%;
+}
+.edu-text-buttons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.edu-text-buttons li:first-child a{
+    width: 180px;
+    background-color: #2374EE;
+    color: white;
+    height: 54px;
+    border-radius: 37px;
+    padding: 20px;
+}
+
+
+.edu-text-buttons li:last-child a{
+    padding: 4px;
+    color: white;
+    font-family: 'poppins';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1120px;
+    height: 72px;
+    padding: 40px 0px;
+}
+
+.company-logo{
+    width: 312px;
+}
+
+.directions{
+    width: 653px;
+    height: 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+}
+.directions li a{
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: white;
+}
+.company-logo a{
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 21.92px;
+    line-height: 150%;
+    letter-spacing: -1%;
+    color: white;
+}
+.company-logo p{
+    font-family: 'Plus Jakarta Display';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.6px;
+    color: rgba(255, 255, 255, 0.6);
+}
