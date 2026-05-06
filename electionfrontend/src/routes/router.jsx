@@ -7,6 +7,7 @@ import VotingIdPage from "../pages/GenerateId.jsx"
 import ContestantPage from "../pages/Contestant.jsx"
 import ContestantsPage from "../pages/ContestantsPages.jsx"
 import CastVotePage from "../pages/CastVote.jsx";
+import ResultsPage from "../pages/ResultPage.jsx";
 
 const router = createBrowserRouter([
     {
@@ -34,8 +35,8 @@ const router = createBrowserRouter([
         element: <ContestantPage />
     },
     {
-        path: "/contestants",
-        element: <ContestantsPage />
+        path: "/result",
+        element: <ResultsPage />
     },
     {
         path: "/vote",

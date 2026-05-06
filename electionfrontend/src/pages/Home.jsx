@@ -50,7 +50,7 @@ const features = [
         ),
         title: "Live Results",
         description: "Track real-time election results as votes are counted. Transparent, live, and publicly accessible.",
-        link: "/results",
+        link: "/result",
         label: "View results",
         color: "purple",
     },

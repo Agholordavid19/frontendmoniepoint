@@ -85,7 +85,11 @@ export const fakeStoreApi = createApi({
                 method: "POST",
                 body,
             }),
+        }),
+        getWinners: builder.query({
+            query: () => "/api/v1/voting/winners",
         })
+
 
     }),
 })
@@ -102,5 +106,6 @@ export const {
     useDeleteContestantMutation,
     useGetContestantsByPositionQuery,
     useGetContestantByEmailQuery,
-    useCastVoteMutation
+    useCastVoteMutation,
+    useGetWinnersQuery
 } = fakeStoreApi

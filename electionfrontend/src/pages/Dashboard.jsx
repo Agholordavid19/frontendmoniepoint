@@ -48,7 +48,7 @@ const navItems = [
         ),
         label: "View Winners",
         description: "See live results and declared winners.",
-        path: "/results",
+        path: "/result",
         color: "purple",
     },
     {
