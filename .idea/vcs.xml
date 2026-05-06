@@ -3,6 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/biccas" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/moniepointelectionfrontend" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/reduxMoniepoint/redux" vcs="Git" />
   </component>
 </project>
